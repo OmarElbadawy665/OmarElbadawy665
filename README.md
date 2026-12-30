@@ -1,6 +1,6 @@
 # Omar Elbadawy
 
-Software engineer focused on correctness, reproducible failures, and test-backed fixes in production infrastructure.
+17 year old junior in high school focused on correctness, reproducible failures, and test-backed fixes in production infrastructure.
 
 ## Selected upstream work
 
